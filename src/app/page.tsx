@@ -1,65 +1,76 @@
-import Image from "next/image";
+import React from 'react';
+import Header1 from '@/components/Header/Header1';
+import HeroBanner1 from '@/components/HeroBanner/HeroBanner1';
+import Brand1 from '@/components/Brand/Brand1';
+import About1 from '@/components/About/About1';
+import HowWork from '@/components/HowWork/HowWork';
+import Choose1 from '@/components/Choose/Choose1';
+import Feature1 from '@/components/Feature/Feature1';
+import Pricing1 from '@/components/Pricing/Pricing1';
+import Cta1 from '@/components/Cta/Cta1';
+import Footer from '@/components/Footer/Footer';
 
 export default function Home() {
   return (
-    <div className="flex flex-col flex-1 items-center justify-center bg-zinc-50 font-sans dark:bg-black">
-      <main className="flex flex-1 w-full max-w-3xl flex-col items-center justify-between py-32 px-16 bg-white dark:bg-black sm:items-start">
-        <Image
-          className="dark:invert"
-          src="/next.svg"
-          alt="Next.js logo"
-          width={100}
-          height={20}
-          priority
-        />
-        <div className="flex flex-col items-center gap-6 text-center sm:items-start sm:text-left">
-          <h1 className="max-w-xs text-3xl font-semibold leading-10 tracking-tight text-black dark:text-zinc-50">
-            To get started, edit the page.tsx file.
-          </h1>
-          <p className="max-w-md text-lg leading-8 text-zinc-600 dark:text-zinc-400">
-            Looking for a starting point or more instructions? Head over to{" "}
-            <a
-              href="https://vercel.com/templates?framework=next.js&utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              className="font-medium text-zinc-950 dark:text-zinc-50"
-            >
-              Templates
-            </a>{" "}
-            or the{" "}
-            <a
-              href="https://nextjs.org/learn?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              className="font-medium text-zinc-950 dark:text-zinc-50"
-            >
-              Learning
-            </a>{" "}
-            center.
-          </p>
-        </div>
-        <div className="flex flex-col gap-4 text-base font-medium sm:flex-row">
-          <a
-            className="flex h-12 w-full items-center justify-center gap-2 rounded-full bg-foreground px-5 text-background transition-colors hover:bg-[#383838] dark:hover:bg-[#ccc] md:w-[158px]"
-            href="https://vercel.com/new?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            <Image
-              className="dark:invert"
-              src="/vercel.svg"
-              alt="Vercel logomark"
-              width={16}
-              height={16}
-            />
-            Deploy Now
-          </a>
-          <a
-            className="flex h-12 w-full items-center justify-center rounded-full border border-solid border-black/[.08] px-5 transition-colors hover:border-transparent hover:bg-black/[.04] dark:border-white/[.145] dark:hover:bg-[#1a1a1a] md:w-[158px]"
-            href="https://nextjs.org/docs?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            Documentation
-          </a>
-        </div>
-      </main>
+    <div className="relative font-sans text-gray-800 bg-white min-h-screen">
+      <Header1 />
+      <HeroBanner1
+        subtitle="<span className='text-primary pr-2'>News!</span>Find Your Solution"
+        title="We Develop Websites, Applications, and Brands."
+        content="There are many variations of passages of Lorem Ipsum available, but the majority have suffered alteration in some form, by injected humour, or randomised words which don't look even slightly believable."
+        btnname="Get Started Now"
+        btnurl="/contact"
+        btntwo="Learn More"
+        btn2url="/about"
+        cusimg="/assets/images/intro/introProfileThumb1_1.png"
+        cusnumber="2,291"
+        cuscontent="Happy Customers"
+        rating="4.8/5"
+        ratingcon="Rating"
+        img="/assets/images/intro/introThumb1_1.png"
+      />
+      <Brand1 />
+      <About1
+        img1="/assets/images/about/aboutThumb1_1.png"
+        img2="/assets/images/about/aboutThumb1_2.png"
+        subtitle="About Our App"
+        title="Simple Reports & Analytics Backdown As it"
+        content="There are many variations of passages of Lorem Ipsum available, but the majority have suffered alteration in some form, by injected humour."
+        FeatureList={[
+            "With our Technological and Marketing Solutions.",
+            "We are trusted all over the world.",
+            "Start Your 14 Days Free Trials Today!",
+        ]}                
+        btnname="Discover More"
+        btnurl="/about"
+      />
+      <HowWork /> 
+      <Choose1
+        subtitle="App Advantage"
+        title="Get Benefit By Using Trending Apps"
+        content="There are many variations of passages of Lorem Ipsum available, but the majority have suffered alteration in some form, by injected humour, or randomised words which don't look even slightly"
+        FeatureList={[
+            "Friendly Design",
+            "SEO Optimized",
+        ]} 
+        FeatureList2={[
+            "Cloud Storage",
+            "Strong Security",
+        ]}                 
+        btnname="Download App"
+        btnurl="/about"
+      />
+      <Feature1 />
+      <Pricing1 />
+      <Cta1
+        subtitle="Our App"
+        title="Download our app and start your free trail to get started today!"
+        content="There are many variations of passages of Lorem Ipsum available, but the majority have suffered alteration in some form, by injected humour, or randomised"
+        btnurl1="https://play.google.com/store"
+        btnurl2="https://www.apple.com/store"
+        img="/assets/images/cta/ctaThumb1_1.png"
+      />
+      <Footer />
     </div>
   );
 }
